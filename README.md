@@ -6,6 +6,7 @@ Unity package that sends eye tracking data from a Varjo headset to iMotions.
 
 - Unity 2021.3, 2022.3 or Unity 6 (tested up to 6000.6)
 - Varjo Base 4.6 or newer
+- [Git](https://git-scm.com/downloads) installed on the computer (Unity uses it to fetch the package)
 
 ## Install
 
