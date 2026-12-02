@@ -1,0 +1,4 @@
+{
+	"name": "Three.iMotions.Varjo.Installer",
+	"includePlatforms": [ "Editor" ]
+}

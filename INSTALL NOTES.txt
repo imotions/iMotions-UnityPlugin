@@ -1,0 +1,22 @@
+iMotions Varjo Integration v2.1.6
+
+Works with Unity 2021.3, 2022.3 and Unity 6 (tested up to 6000.6). See README.md for the full setup.
+For Unity 2020.3, use v2.1.5: the bundled Varjo XR Plugin 3.7.3 needs Unity 2021.3 or newer.
+Needs Varjo Base 4.6 or newer.
+
+Install:
+1. Create a new Unity project.
+2. In Unity, open "Window" > "Package Manager".
+3. Click "+" > "Add package from tarball" and select com.threespacelab.imotions.varjointegration-2.1.6.tgz.
+   Don't add the Varjo XR Plugin first. The package installs the Varjo XR Plugin and the iMotions Integration Core itself.
+4. Wait until the import has finished. A few errors can appear while the bundled packages are still installing; they clear on their own.
+   If they don't, save the project and restart Unity.
+
+Samples: in "Package Manager", select the package, open "Samples" and import the set that matches your project's render pipeline:
+- "URP Samples" for a URP project (the default for new projects in Unity 6)
+- "Built-in Render Pipeline Samples" for a Built-in project
+- "HDRP Samples" for an HDRP project
+A sample set for a different render pipeline shows pink.
+
+Before you build or run your study: in "Edit" > "Project Settings" > "Player" > "Resolution and Presentation", check "Run In Background".
+Without it, Unity pauses when its window loses focus (for example when you click on iMotions), and iMotions stops receiving gaze data.
