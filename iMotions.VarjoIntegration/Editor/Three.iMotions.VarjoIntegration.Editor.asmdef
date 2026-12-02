@@ -1,0 +1,28 @@
+{
+    "name": "Three.iMotions.VarjoIntegration.Editor",
+    "rootNamespace": "",
+    "references": [
+        "Three.iMotions.VarjoIntegration",
+        "Three.iMotions.Core",
+        "Three.iMotions.Core.Editor",
+        "Varjo.XR"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [ "THREE_HAVE_IMOTIONS_CORE",
+        "THREE_IMOTIONS_PLUGINS_INSTALLED" ],
+    "versionDefines": [
+        {
+            "name": "com.threespacelab.imotions.core",
+            "expression": "",
+            "define": "THREE_HAVE_IMOTIONS_CORE"
+        }
+    ],
+    "noEngineReferences": false
+}

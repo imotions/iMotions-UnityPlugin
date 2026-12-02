@@ -1,0 +1,40 @@
+{
+  "name": "com.threespacelab.imotions.varjointegration",
+  "version": "2.1.5",
+  "displayName": "3SL: iMotions Varjo Integration",
+  "unity": "2020.3",
+  "keywords": [],
+  "dependencies": {},
+  "samples": [
+    {
+      "displayName": "Built-in Render Pipeline Samples",
+      "description": "Sample scenes and prefabs showing how to use various features of the package with the built-in render pipeline.",
+      "path": "Samples~/BuiltInRenderPipeline"
+    },
+    {
+      "displayName": "URP Samples",
+      "description": "Sample scenes and prefabs showing how to use various features of the package with the Universal Render Pipeline (the default for new Unity 6 projects).",
+      "path": "Samples~/URP"
+    },
+    {
+      "displayName": "Hand Tracking Samples (Built-in Render Pipeline)",
+      "description": "Sample scene and prefabs for hand tracking with the built-in render pipeline.",
+      "path": "Samples~/BIRPHandTracking"
+    },
+    {
+      "displayName": "HDRP Samples",
+      "description": "Sample scenes demonstrating how to use various features of the package with the High-Definition Render Pipeline",
+      "path": "Samples~/HDRP"
+    },
+    {
+      "displayName": "Hand Tracking Samples (HDRP)",
+      "description": "Sample scene and prefabs for hand tracking with the High Definition Render Pipeline",
+      "path": "Samples~/HDRPHandTracking"
+    }
+  ],
+  "author": {
+    "name": "Three Space Lab Team"
+  },
+  "description": "iMotions Varjo Integration, developed by Three Space Lab, Inc.",
+  "hideInEditor": false
+}
