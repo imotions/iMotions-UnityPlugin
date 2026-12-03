@@ -1,7 +1,7 @@
 # iMotions Vive Pro Eye Integration
 
 Unity package that sends eye tracking data from an HTC Vive Pro Eye to iMotions.
-It is used together with the Vive SRanipal Eye SDK for Unity.
+It is used together with the Vive SRanipal Eye SDK for Unity, which is also on this branch.
 
 ## Versions
 
@@ -18,3 +18,10 @@ Use v1.5 unless your project is tied to the older Unity and SDK versions.
 2. Follow "Steps for setting up your project" in that folder's README:
    - [v1.5 README](v1.5/README.md)
    - [v1.2 README](v1.2/README.md)
+
+## Vive SRanipal SDK
+
+The SRanipal SDK is made by HTC. [sranipal-sdk](sranipal-sdk) holds `SDK-v1.3.3.0.zip` (389 MB), unchanged.
+
+1. Open [sranipal-sdk/SDK-v1.3.3.0.zip](sranipal-sdk/SDK-v1.3.3.0.zip) and click the download button.
+2. Unzip it. The file to import into Unity is `SDK/02_Unity/Vive-SRanipal-Unity-Plugin.unitypackage`.
