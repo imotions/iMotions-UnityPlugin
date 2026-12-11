@@ -21,7 +21,8 @@ storage/Android/data/<your.app.package.name>/files/imotions/
 
 ## 📦 Installation and Usage
 
-- Unity 6 or Unity 2022.3 (tested on Unity 6000.6.9f1 and 2022.3.40f1)
+- Unity 6 (6000.0.66f2 or newer, tested on Unity 6000.6.9f1). Meta XR Core SDK 203 and newer need Unity 6.
+- Unity 2022.3: use the last version that supports it, "https://github.com/imotions/iMotions-UnityPlugin.git#meta-unity2022"
 - Build settings platform set to Android
 - Inside Unity go to: "Window/Package Manager"
 - Click the "+" sign on top left upper corner
